@@ -1,0 +1,1 @@
+This page will outline the necessary instructions to setup the browser extension for Destiny Utility Belt.
