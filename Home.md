@@ -1,1 +1,1 @@
-Welcome to the DUB wiki!
+Welcome to the Pockets Infinity wiki!
