@@ -1,4 +1,4 @@
-## Requirements
+## What You'll Need
 - [Bungie Platform Developer API-Key](https://www.bungie.net/en/User/API)
 - [Chrome Desktop Web Browser](https://www.google.com/intl/en/chrome/browser/desktop/index.html)
 
