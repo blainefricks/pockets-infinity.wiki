@@ -14,4 +14,4 @@ var apiKey = 'ENTER_YOUR_API_KEY_HERE';
 
 Enable [Chrome Extensions Developer Mode](https://developer.chrome.com/extensions/faq#faq-dev-01) and point it to the `app/` folder.
 
-Once you have installed the Chrome Extension, press the Pockets Infinity icon or options page to launch. Press `Ctr + Shift + J` on Windows or `Cmd + Opt + J` on Mac to view the Console and see your Destiny data that Pockets Infinity fetches.
+Once you have installed the Chrome Extension, press the Pockets Infinity icon or options page to launch.
